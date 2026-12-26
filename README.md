@@ -1,7 +1,8 @@
 # nhomtaiMinh
 ho_va_ten: Nguyen_Tan_Tai
 #MSV:261021003807
-
+ho_va_ten: Nguyen_Duy_Bao_Minh
+#MSV:261021005215
 
 
 #Chương trình làm thẻ thành viên quán cà phê
