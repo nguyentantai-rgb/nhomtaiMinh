@@ -15,5 +15,5 @@ I->tinh_tien_sau_giam(hang,tong_tien)
 python3 the_thanh_vien.py
 
 #Thành viên thực hiện:
-Nguyễn Tấn Tài: chon_hang_the(), gioi_thieu_hang_the()
-Nguyễn Duy Bảo Minh: tinh_tien_sau_giam(hang,tong_tien)
+Nguyễn Tấn Tài: chon_hang_the(), gioi_thieu_hang_the(), tinh_tien_sau_giam(hang,tong_tien)
+Nguyễn Duy Bảo Minh: kiểm tra và chạy thử code
